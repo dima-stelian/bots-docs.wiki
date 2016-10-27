@@ -11,6 +11,7 @@ class MyClass extends BotBase {
         ... your code here
     }
 }
+```
 
 ### onSessionReady(sessionID, cookies, apiKey);
 
