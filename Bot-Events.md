@@ -1,5 +1,12 @@
 # Events
 
+```
+bot_instance.on('event', (args) =>{
+   ...
+});
+```
+
+
 ### bot.onLogOn
 * bot_instance
 * response_object
